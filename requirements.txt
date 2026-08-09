@@ -1,0 +1,9 @@
+deepface
+tensorflow
+tf-keras
+streamlit
+opencv-python-headless
+numpy
+scikit-learn
+pandas
+pillow
